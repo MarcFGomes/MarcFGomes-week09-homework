@@ -1,0 +1,16 @@
+{
+  "name": "week09-homework",
+  "version": "1.0.0",
+  "description": "Week 9 challenge - create README.md",
+  "license": "ISC",
+  "author": "Marc G.",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.4"
+  }
+}
